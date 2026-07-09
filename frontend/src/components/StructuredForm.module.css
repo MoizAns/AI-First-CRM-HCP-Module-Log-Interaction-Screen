@@ -1,0 +1,11 @@
+.form {
+  max-width: 520px;
+  padding: var(--space-5) 0;
+}
+
+.savedMsg {
+  margin-top: var(--space-3);
+  color: var(--color-positive);
+  font-size: 13px;
+  font-weight: 600;
+}

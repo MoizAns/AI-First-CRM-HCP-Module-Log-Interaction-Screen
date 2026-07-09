@@ -1,0 +1,47 @@
+:root {
+  /* Brand palette — clinical teal & ink, built for a pharma field-rep tool */
+  --color-ink: #12211f;
+  --color-brand-900: #0d3230;
+  --color-brand-700: #14544f;
+  --color-brand-500: #1f7d73;
+  --color-brand-400: #2fa393;
+  --color-accent: #e0813f;
+  --color-accent-soft: #fbe6d4;
+
+  --color-bg: #f5f7f6;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eef2f1;
+  --color-border: #dfe6e4;
+
+  --color-text-primary: #16211f;
+  --color-text-secondary: #56635f;
+  --color-text-inverse: #f5f7f6;
+
+  --color-positive: #1f7d4f;
+  --color-positive-bg: #e5f4ea;
+  --color-neutral: #8a6d1f;
+  --color-neutral-bg: #faf3df;
+  --color-negative: #b5402e;
+  --color-negative-bg: #fbe8e4;
+
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --shadow-sm: 0 1px 2px rgba(15, 35, 32, 0.06);
+  --shadow-md: 0 4px 16px rgba(15, 35, 32, 0.08);
+  --shadow-lg: 0 12px 32px rgba(15, 35, 32, 0.12);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --sidebar-width: 240px;
+}

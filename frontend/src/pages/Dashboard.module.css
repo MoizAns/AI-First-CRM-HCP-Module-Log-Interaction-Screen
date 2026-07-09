@@ -1,0 +1,135 @@
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.headerActions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.statCard {
+  padding: var(--space-5);
+  border-left: 3px solid var(--color-brand-500);
+}
+
+.statCard.positive {
+  border-left-color: var(--color-positive);
+}
+
+.statCard.accent {
+  border-left-color: var(--color-accent);
+}
+
+.statLabel {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+}
+
+.statValue {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--color-ink);
+  margin-top: var(--space-2);
+}
+
+.statSub {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-top: var(--space-1);
+}
+
+.productsCard, .recentCard {
+  padding: var(--space-5);
+  margin-bottom: var(--space-5);
+}
+
+.productsList {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.productRow {
+  display: grid;
+  grid-template-columns: 120px 1fr 32px;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 13px;
+}
+
+.productBarTrack {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--color-surface-muted);
+  overflow: hidden;
+}
+
+.productBarFill {
+  height: 100%;
+  background: var(--color-brand-500);
+  border-radius: 4px;
+}
+
+.productCount {
+  text-align: right;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.recentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-4);
+}
+
+.recentRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--color-border);
+  gap: var(--space-4);
+}
+
+.recentHcp {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-ink);
+}
+
+.emptyState {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  padding: var(--space-4) 0;
+}
+
+@media (max-width: 1100px) {
+  .cardGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+  .productRow {
+    grid-template-columns: 90px 1fr 28px;
+  }
+}

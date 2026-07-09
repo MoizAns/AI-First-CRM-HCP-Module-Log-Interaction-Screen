@@ -1,0 +1,77 @@
+.filterRow {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.filterChip {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.filterChipActive {
+  background: var(--color-brand-700);
+  border-color: var(--color-brand-700);
+  color: #fff;
+}
+
+.tableCard {
+  padding: var(--space-5);
+  overflow-x: auto;
+}
+
+.tableHeader, .tableRow {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 2.2fr 1.4fr 1fr 1fr;
+  gap: var(--space-4);
+  align-items: center;
+  font-size: 13px;
+  min-width: 800px;
+}
+
+.tableHeader {
+  font-weight: 700;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tableRow {
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tableRow:last-child {
+  border-bottom: none;
+}
+
+.hcpCell {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.summaryCell {
+  color: var(--color-text-primary);
+}
+
+.typeTag {
+  background: var(--color-surface-muted);
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.emptyState {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  padding: var(--space-4) 0;
+}
